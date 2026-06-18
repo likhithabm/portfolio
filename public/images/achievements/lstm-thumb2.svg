@@ -1,0 +1,7 @@
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#F0F0EB" />
+  <rect x="15" y="15" width="570" height="370" stroke="#1A1A1A" stroke-width="1.5" stroke-dasharray="6 6" fill="none" />
+  <text x="50%" y="45%" font-family="sans-serif" font-size="20" fill="#1A1A1A" font-weight="bold" text-anchor="middle">LSTM ARCHITECTURE</text>
+  <text x="50%" y="55%" font-family="sans-serif" font-size="12" fill="#8E8D88" text-anchor="middle">Recurrent neural network block diagram</text>
+  <text x="50%" y="65%" font-family="sans-serif" font-size="10" fill="#8E8D88" text-anchor="middle">Filename: lstm-thumb2.svg</text>
+</svg>
